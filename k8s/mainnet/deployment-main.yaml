@@ -22,7 +22,7 @@ spec:
         - name: regcred
       containers:
         - name: biatec-web-main
-          image: scholtz2/biatec-web:1.2026.09.18-main
+          image: scholtz2/biatec-web:1.2026.12.10-main
           imagePullPolicy: Always
           ports:
             - containerPort: 8080
