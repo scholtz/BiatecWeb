@@ -1,0 +1,94 @@
+<svg
+  width="100%"
+  height="100%"
+  viewBox="0 0 1505 478"
+  version="1.1"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <!-- Biatec display alphabet, drawn to match the BIATEC wordmark.
+       Each glyph sits in its own group on a 118-unit cap height; data-advance is the glyph width. -->
+  <g id="biatec-font" aria-label="Biatec alphabet" style="fill: var(--primary-color)">
+    <g id="glyph-A" aria-label="A" data-advance="183" transform="translate(20 20)">
+      <path d="M0 118L76 9Q82 -1 92 -1Q101 -1 108 9L183 118H147L91 35L35 118Z" />
+      <path d="M61 118L91 73L122 118Z" />
+    </g>
+    <g id="glyph-B" aria-label="B" data-advance="153" transform="translate(227 20)">
+      <path d="M0 0H110C134 0 150 13 150 34C150 44 144 52 133 57C146 61 153 71 153 84C153 105 137 118 112 118H4V46H105C114 46 119 42 119 35C119 29 114 25 105 25H16ZM35 70V93H107C117 93 122 89 122 82C122 74 117 70 107 70Z" />
+    </g>
+    <g id="glyph-C" aria-label="C" data-advance="134" transform="translate(404 20)">
+      <path d="M61 0H134L117 26H63C45 26 31 41 31 59C31 78 44 93 63 93H134V118H60C26 118 0 92 0 59C0 26 26 0 61 0Z" />
+    </g>
+    <g id="glyph-D" aria-label="D" data-advance="136" transform="translate(562 20)">
+      <path d="M0 0H76C110 0 136 26 136 59C136 92 110 118 76 118H4V47H35V93H74C92 93 105 78 105 59C105 41 92 26 74 26H16Z" />
+    </g>
+    <g id="glyph-E" aria-label="E" data-advance="127" transform="translate(722 20)">
+      <path d="M42 0H127V26H46Q31 26 31 41V47H119V71H31V78Q31 93 46 93H127V118H42C16 118 0 103 0 79V40C0 16 16 0 42 0Z" />
+    </g>
+    <g id="glyph-F" aria-label="F" data-advance="127" transform="translate(873 20)">
+      <path d="M42 0H127V26H46Q31 26 31 41V47H119V71H31V118H0V40C0 16 16 0 42 0Z" />
+    </g>
+    <g id="glyph-G" aria-label="G" data-advance="136" transform="translate(1024 20)">
+      <path d="M61 0H134L117 26H63C45 26 31 41 31 59C31 78 44 93 63 93H105V71H70V47H136V118H60C26 118 0 92 0 59C0 26 26 0 61 0Z" />
+    </g>
+    <g id="glyph-H" aria-label="H" data-advance="136" transform="translate(1184 20)">
+      <path d="M0 0H31V47H105V0H136V118H105V71H31V118H0Z" />
+    </g>
+    <g id="glyph-I" aria-label="I" data-advance="31" transform="translate(1344 20)">
+      <path d="M0 0H31V118H0Z" />
+    </g>
+    <g id="glyph-J" aria-label="J" data-advance="105" transform="translate(20 180)">
+      <path d="M74 0H105V66C105 98 84 118 52 118H0L17 93H50C65 93 74 83 74 68Z" />
+    </g>
+    <g id="glyph-K" aria-label="K" data-advance="138" transform="translate(149 180)">
+      <path d="M0 0H31V118H0Z" />
+      <path d="M38 59L96 0H138L78 59L138 118H96Z" />
+    </g>
+    <g id="glyph-L" aria-label="L" data-advance="127" transform="translate(311 180)">
+      <path d="M0 0H31V78Q31 93 46 93H127V118H42C16 118 0 103 0 79Z" />
+    </g>
+    <g id="glyph-M" aria-label="M" data-advance="170" transform="translate(462 180)">
+      <path d="M0 118V0H36L85 70L134 0H170V118H139V45L88 118H82L31 45V118Z" />
+    </g>
+    <g id="glyph-N" aria-label="N" data-advance="136" transform="translate(656 180)">
+      <path d="M0 118V0H40L105 80V0H136V118H96L31 38V118Z" />
+    </g>
+    <g id="glyph-O" aria-label="O" data-advance="142" transform="translate(816 180)">
+      <path d="M61 0H81C116 0 142 26 142 59C142 92 116 118 81 118H61C26 118 0 92 0 59C0 26 26 0 61 0ZM63 26C45 26 31 41 31 59C31 78 44 93 63 93H79C98 93 111 78 111 59C111 41 97 26 79 26Z" />
+    </g>
+    <g id="glyph-P" aria-label="P" data-advance="150" transform="translate(982 180)">
+      <path d="M0 0H110C134 0 150 14 150 36C150 58 134 71 110 71H35V118H4V46H105C114 46 119 42 119 35.5C119 29 114 25 105 25H16Z" />
+    </g>
+    <g id="glyph-Q" aria-label="Q" data-advance="152" transform="translate(1156 180)">
+      <path d="M61 0H81C116 0 142 26 142 59C142 92 116 118 81 118H61C26 118 0 92 0 59C0 26 26 0 61 0ZM63 26C45 26 31 41 31 59C31 78 44 93 63 93H79C98 93 111 78 111 59C111 41 97 26 79 26Z" />
+      <path d="M84 72H119L152 118H117Z" />
+    </g>
+    <g id="glyph-R" aria-label="R" data-advance="153" transform="translate(1332 180)">
+      <path d="M0 0H110C134 0 150 14 150 36C150 55 138 68 119 70.5L153 118H115L82 71H35V118H4V46H105C114 46 119 42 119 35.5C119 29 114 25 105 25H16Z" />
+    </g>
+    <g id="glyph-S" aria-label="S" data-advance="136" transform="translate(20 340)">
+      <path d="M40 0H134L117 26H42C35 26 31 30 31 36.5C31 43 35 47 42 47H96C120 47 136 60 136 82.5C136 105 120 118 96 118H0L17 93H94C101 93 105 89 105 82C105 75 101 71 94 71H40C16 71 0 58 0 35.5C0 13 16 0 40 0Z" />
+    </g>
+    <g id="glyph-T" aria-label="T" data-advance="137" transform="translate(180 340)">
+      <path d="M0 0H137V26H89V118H58V26H16Z" />
+    </g>
+    <g id="glyph-U" aria-label="U" data-advance="136" transform="translate(341 340)">
+      <path d="M0 0H31V60C31 80 44 93 63 93H73C92 93 105 80 105 60V0H136V59C136 92 110 118 75 118H61C26 118 0 92 0 59Z" />
+    </g>
+    <g id="glyph-V" aria-label="V" data-advance="183" transform="translate(501 340)">
+      <path d="M0 0L76 109Q82 119 92 119Q101 119 108 109L183 0H147L91 83L35 0Z" />
+      <path d="M61 0L91 45L122 0Z" />
+    </g>
+    <g id="glyph-W" aria-label="W" data-advance="170" transform="translate(708 340)">
+      <path d="M0 0V118H36L85 48L134 118H170V0H139V73L88 0H82L31 73V0Z" />
+    </g>
+    <g id="glyph-X" aria-label="X" data-advance="144" transform="translate(902 340)">
+      <path d="M0 0H40L72 36L104 0H144L92 59L144 118H104L72 82L40 118H0L52 59Z" />
+    </g>
+    <g id="glyph-Y" aria-label="Y" data-advance="144" transform="translate(1070 340)">
+      <path d="M0 0H38L72 44L106 0H144L87.5 72V118H56.5V72Z" />
+    </g>
+    <g id="glyph-Z" aria-label="Z" data-advance="140" transform="translate(1238 340)">
+      <path d="M0 0H140L60 93H124L140 118H0L80 26H16Z" />
+    </g>
+  </g>
+</svg>
