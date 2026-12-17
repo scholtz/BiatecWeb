@@ -1,19 +1,19 @@
 <svg
   width="100%"
   height="100%"
-  viewBox="0 0 950 180"
+  viewBox="0 0 541.2 180"
   version="1.1"
   role="img"
   aria-label="Biatec Gold"
   xmlns="http://www.w3.org/2000/svg"
 >
   <defs>
-    <linearGradient id="gold-v2c-bg" x1="0" y1="0" x2="950" y2="180" gradientUnits="userSpaceOnUse">
+    <linearGradient id="gold-v2c-bg" x1="0" y1="0" x2="541.2" y2="180" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#2b1c03" />
       <stop offset="0.55" stop-color="#7a5208" />
       <stop offset="1" stop-color="#d9a019" />
     </linearGradient>
-    <radialGradient id="gold-v2c-glow" cx="860" cy="-20" r="523" gradientUnits="userSpaceOnUse">
+    <radialGradient id="gold-v2c-glow" cx="451.2" cy="-20" r="330" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#ffffff" stop-opacity="0.22" />
       <stop offset="1" stop-color="#ffffff" stop-opacity="0" />
     </radialGradient>
@@ -25,14 +25,14 @@
       <stop offset="0" stop-color="#fffbea" />
       <stop offset="1" stop-color="#ffd966" />
     </linearGradient>
-    <clipPath id="gold-v2c-clip"><rect width="950" height="180" rx="22" /></clipPath>
+    <clipPath id="gold-v2c-clip"><rect width="541.2" height="180" rx="22" /></clipPath>
   </defs>
   <g id="background" clip-path="url(#gold-v2c-clip)">
-    <rect width="950" height="180" fill="url(#gold-v2c-bg)" />
-    <rect width="950" height="180" fill="url(#gold-v2c-halo)" />
-    <rect width="950" height="180" fill="url(#gold-v2c-glow)" />
-    <path d="M620 180L740 0H800L680 180Z" fill="#ffffff" fill-opacity="0.045" />
-    <path d="M715 180L835 0H930L810 180Z" fill="#ffffff" fill-opacity="0.06" />
+    <rect width="541.2" height="180" fill="url(#gold-v2c-bg)" />
+    <rect width="541.2" height="180" fill="url(#gold-v2c-halo)" />
+    <rect width="541.2" height="180" fill="url(#gold-v2c-glow)" />
+    <path d="M211.2 180L331.2 0H391.2L271.2 180Z" fill="#ffffff" fill-opacity="0.045" />
+    <path d="M306.2 180L426.2 0H521.2L401.2 180Z" fill="#ffffff" fill-opacity="0.06" />
   </g>
   <g id="layer1" transform="translate(18 0)">
     <path

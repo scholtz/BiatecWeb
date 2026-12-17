@@ -1,19 +1,19 @@
 <svg
   width="100%"
   height="100%"
-  viewBox="0 0 950 180"
+  viewBox="0 0 642.4 180"
   version="1.1"
   role="img"
   aria-label="Biatec Studio"
   xmlns="http://www.w3.org/2000/svg"
 >
   <defs>
-    <linearGradient id="studio-v2c-bg" x1="0" y1="0" x2="950" y2="180" gradientUnits="userSpaceOnUse">
+    <linearGradient id="studio-v2c-bg" x1="0" y1="0" x2="642.4" y2="180" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#450a17" />
       <stop offset="0.55" stop-color="#9c1230" />
       <stop offset="1" stop-color="#ed3b5c" />
     </linearGradient>
-    <radialGradient id="studio-v2c-glow" cx="860" cy="-20" r="523" gradientUnits="userSpaceOnUse">
+    <radialGradient id="studio-v2c-glow" cx="552.4" cy="-20" r="353" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#ffffff" stop-opacity="0.22" />
       <stop offset="1" stop-color="#ffffff" stop-opacity="0" />
     </radialGradient>
@@ -25,14 +25,14 @@
       <stop offset="0" stop-color="#fff5f6" />
       <stop offset="1" stop-color="#ffb3c0" />
     </linearGradient>
-    <clipPath id="studio-v2c-clip"><rect width="950" height="180" rx="22" /></clipPath>
+    <clipPath id="studio-v2c-clip"><rect width="642.4" height="180" rx="22" /></clipPath>
   </defs>
   <g id="background" clip-path="url(#studio-v2c-clip)">
-    <rect width="950" height="180" fill="url(#studio-v2c-bg)" />
-    <rect width="950" height="180" fill="url(#studio-v2c-halo)" />
-    <rect width="950" height="180" fill="url(#studio-v2c-glow)" />
-    <path d="M620 180L740 0H800L680 180Z" fill="#ffffff" fill-opacity="0.045" />
-    <path d="M715 180L835 0H930L810 180Z" fill="#ffffff" fill-opacity="0.06" />
+    <rect width="642.4" height="180" fill="url(#studio-v2c-bg)" />
+    <rect width="642.4" height="180" fill="url(#studio-v2c-halo)" />
+    <rect width="642.4" height="180" fill="url(#studio-v2c-glow)" />
+    <path d="M312.4 180L432.4 0H492.4L372.4 180Z" fill="#ffffff" fill-opacity="0.045" />
+    <path d="M407.4 180L527.4 0H622.4L502.4 180Z" fill="#ffffff" fill-opacity="0.06" />
   </g>
   <g id="layer1" transform="translate(18 0)">
     <path
