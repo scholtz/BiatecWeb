@@ -25,7 +25,7 @@ Base URL for downloads:
 | `<slug>-icon-v2-color.svg` | Square app icon in the product's colors. The source for favicons. |
 | `font.svg` | The Biatec display alphabet, A to Z. |
 
-Copy the files into the project. Do not hotlink them: GitHub serves raw SVG files as plain text, so they do not load in an `<img>`.
+Copy the files into the project. Do not hotlink them: the files on `main` can change, and GitHub's raw file server is not meant for hosting site images.
 
 ## Which logo to use
 
