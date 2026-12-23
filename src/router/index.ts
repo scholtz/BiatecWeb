@@ -6,7 +6,7 @@ const router = createRouter({
   scrollBehavior(to, from, savedPosition) {
     return new Promise((resolve, reject) => {
       setTimeout(() => {
-        resolve({ left: 0, top: 0 })
+        resolve(to.hash ? { el: to.hash, top: 16 } : { left: 0, top: 0 })
       }, 1)
     })
   },
@@ -21,6 +21,11 @@ const router = createRouter({
       path: '/contact-biatec',
       name: 'contact-biatec',
       component: () => import('../views/ContactBiatec.vue')
+    },
+    {
+      path: '/branding',
+      name: 'branding',
+      component: () => import('../views/BrandingView.vue')
     }
   ]
 })

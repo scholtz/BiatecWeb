@@ -3,7 +3,7 @@ import { ref } from 'vue'
 import { useAppStore } from '@/stores/app'
 import Menubar from 'primevue/menubar'
 import Badge from 'primevue/badge'
-import Logo from '@/assets/projects/biatec.svg?raw'
+import Logo from '@/assets/projects/biatec-v2.svg?raw'
 const store = useAppStore()
 
 const makeMenu = () => {
