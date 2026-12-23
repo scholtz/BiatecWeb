@@ -21,7 +21,7 @@ Keep the layout and copy as they are. When you finish, list what you replaced an
   },
   {
     title: 'Create a logo for a new product',
-    description: 'Builds the color badge and the single-color logo from the official parts.',
+    description: 'Builds the color badge, single-color logo and app icon from the official parts.',
     text: `Create the Biatec v2 logo files for a new product.
 Product name: <name>
 Color direction: <for example dark teal to light teal>
@@ -29,7 +29,7 @@ Color direction: <for example dark teal to light teal>
 First read ${instructionsUrl} and follow the section "Adding a new product logo".
 Build the name only from the glyphs in font.svg. Keep the emblem and the BIATEC wordmark unchanged.
 Propose the palette and wait for my approval before you create the files.
-Then render both SVG files and compare them with the Biatec Wallet logo.`
+Then render all three SVG files and compare them with the Biatec Wallet files.`
   },
   {
     title: 'Create a banner or social image',

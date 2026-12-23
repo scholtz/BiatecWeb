@@ -11,7 +11,7 @@ export interface BrandColors {
 }
 
 export interface BrandProduct {
-  /** File prefix in src/assets/projects: <slug>-v2.svg and <slug>-v2-color.svg */
+  /** File prefix in src/assets/projects: <slug>-v2.svg, <slug>-v2-color.svg, <slug>-icon-v2-color.svg */
   slug: string
   name: string
   url?: string

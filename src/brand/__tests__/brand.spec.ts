@@ -15,6 +15,14 @@ describe.each(brandProducts)('$name brand data', ({ slug, name, colors }) => {
     expect(badge.match(/id="biatec-wordmark"[^>]*fill="(#\w{6})"/)?.[1]).toBe(colors.tint)
   })
 
+  it('matches the app icon', () => {
+    const icon = asset(`${slug}-icon-v2-color.svg`)
+    const stops = [...icon.matchAll(/stop-color="(#\w{6})"/g)].map((match) => match[1])
+    const { start, mid, end, emblemTop, emblemBottom } = colors
+    expect(stops).toEqual([start, mid, end, emblemTop, emblemBottom])
+    expect(icon).toContain(`aria-label="${name}"`)
+  })
+
   it('matches the AI instructions', () => {
     const { start, mid, end, tint, emblemTop, emblemBottom } = colors
     const cells = [slug, start, mid, end, tint, emblemTop, emblemBottom].map((c) => `\`${c}\``)

@@ -21,8 +21,8 @@ Base URL for downloads:
 | --- | --- |
 | `<slug>-v2-color.svg` | Color badge with its own background. The default choice. |
 | `<slug>-v2.svg` | Single-color logo with a transparent background. |
-| `biatec-emblem.svg` | Rider emblem only, single color. For avatars and tight spaces. |
-| `biatec-icon-v2-color.svg` | Square app icon and favicon for the Biatec parent brand. |
+| `biatec-emblem.svg` | Rider emblem only, single color. For tight spaces. |
+| `<slug>-icon-v2-color.svg` | Square app icon in the product's colors. The source for favicons. |
 | `font.svg` | The Biatec display alphabet, A to Z. |
 
 Copy the files into the project. Do not hotlink them: GitHub serves raw SVG files as plain text, so they do not load in an `<img>`.
@@ -32,6 +32,7 @@ Copy the files into the project. Do not hotlink them: GitHub serves raw SVG file
 - Header, landing page, README or social card: `<slug>-v2-color.svg`.
 - Photo, video or patterned background: `<slug>-v2-color.svg`, because it brings its own background.
 - Plain background where the logo must follow the theme: `<slug>-v2.svg`.
+- Favicon, app icon or square avatar: `<slug>-icon-v2-color.svg`. Export the PNG and ICO sizes from it. For `apple-touch-icon.png`, remove the `rx` from the `rect` first, because iOS rounds the corners itself.
 - Smaller than 120 px wide: `biatec-emblem.svg`, at least 24 px high.
 - Keep clear space on every side of at least 10 % of the logo's height.
 
@@ -115,12 +116,13 @@ Do this only when the user asks for a new product. Confirm the name and palette 
 7. Rename the `wallet-v2c-` ids and every reference to them to `<slug>-v2c-`. Update every `aria-label`.
 8. Replace the colors with the new palette: the three gradient stops, the halo, the emblem gradient and the wordmark tint. The halo uses End.
 9. In the single-color file, keep the 915 wide `viewBox`. If the name is too long for it (216 + 0.45 x N is more than 905), ask the user.
-10. Render both files and compare them with the Wallet logo.
+10. Copy `wallet-icon-v2-color.svg` to `<slug>-icon-v2-color.svg`. Rename its ids and `aria-label`, and set the three background stops and the two emblem stops to the new palette. Change nothing else.
+11. Render all three files and compare them with the Wallet files.
 
 ## Rebranding an existing product
 
 1. Find every v1 logo, favicon, social image and hard-coded brand color in the project.
-2. Copy in the v2 files for that product and replace each v1 logo.
+2. Copy in the v2 files for that product and replace each v1 logo. Export new favicons from the product's icon file.
 3. Define the palette as CSS variables and use them in place of the old brand colors.
 4. Keep the layout and copy unless the user asked to change them.
 5. Check light and dark themes, a 390 px wide screen and text contrast (at least 4.5:1).

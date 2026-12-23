@@ -3,7 +3,6 @@ import { onBeforeUnmount, onMounted, ref } from 'vue'
 import Layout from '@/layouts/PublicLayout.vue'
 import Alphabet from '@/assets/projects/font.svg?raw'
 import EmblemUrl from '@/assets/projects/biatec-emblem.svg?url'
-import IconUrl from '@/assets/projects/biatec-icon-v2-color.svg?url'
 import FontUrl from '@/assets/projects/font.svg?url'
 import { brandProducts, type BrandProduct } from '@/brand/products'
 import { brandPrompts, instructionsPath } from '@/brand/prompts'
@@ -13,6 +12,7 @@ const logoUrls = import.meta.glob<string>('../assets/projects/*-v2*.svg', {
   as: 'url'
 })
 const colorLogo = (slug: string) => logoUrls[`../assets/projects/${slug}-v2-color.svg`]
+const icon = (slug: string) => logoUrls[`../assets/projects/${slug}-icon-v2-color.svg`]
 const monoLogo = (slug: string) => logoUrls[`../assets/projects/${slug}-v2.svg`]
 
 const master = brandProducts[0]
@@ -132,11 +132,11 @@ onBeforeUnmount(() => clearTimeout(statusTimer))
           </figure>
           <figure>
             <div class="brand-tile">
-              <img :src="IconUrl" alt="Biatec app icon" />
+              <img :src="icon('biatec')" alt="Biatec app icon" />
             </div>
             <figcaption>
               App icon
-              <a :href="IconUrl" download="biatec-icon-v2-color.svg">Download SVG</a>
+              <a :href="icon('biatec')" download="biatec-icon-v2-color.svg">Download SVG</a>
             </figcaption>
           </figure>
         </div>
@@ -160,11 +160,14 @@ onBeforeUnmount(() => clearTimeout(statusTimer))
               }}</a>
               <template v-else>{{ product.name }}</template>
             </h3>
-            <img
-              class="brand-badge"
-              :src="colorLogo(product.slug)"
-              :alt="`${product.name} color badge`"
-            />
+            <div class="brand-logos">
+              <img
+                class="brand-badge"
+                :src="colorLogo(product.slug)"
+                :alt="`${product.name} color badge`"
+              />
+              <img class="brand-icon" :src="icon(product.slug)" :alt="`${product.name} app icon`" />
+            </div>
             <div class="brand-mono">
               <div
                 class="brand-mask"
@@ -193,6 +196,9 @@ onBeforeUnmount(() => clearTimeout(statusTimer))
               >
               <a :href="monoLogo(product.slug)" :download="`${product.slug}-v2.svg`"
                 >Single-color SVG</a
+              >
+              <a :href="icon(product.slug)" :download="`${product.slug}-icon-v2-color.svg`"
+                >Icon SVG</a
               >
             </p>
           </article>
@@ -428,8 +434,19 @@ onBeforeUnmount(() => clearTimeout(statusTimer))
 .brand-product h3 {
   margin: 0;
 }
+.brand-logos {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+.brand-icon {
+  width: 56px;
+  height: 56px;
+}
 .brand-badge {
-  width: 100%;
+  flex: 1;
+  min-width: 0;
   height: 72px;
   object-fit: contain;
   object-position: left;
