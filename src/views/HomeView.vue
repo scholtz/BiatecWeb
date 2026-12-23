@@ -2,15 +2,7 @@
 import Layout from '@/layouts/PublicLayout.vue'
 import Card from 'primevue/card'
 import Button from 'primevue/button'
-import IconNFTs from '@/assets/projects/nfts.svg?raw'
-import IconGold from '@/assets/projects/gold.svg?raw'
-import IconAccounting from '@/assets/projects/accounting.svg?raw'
-import IconBiatec from '@/assets/projects/biatec.svg?raw'
-import IconDEX from '@/assets/projects/dex.svg?raw'
-import IconScheduler from '@/assets/projects/scheduler.svg?raw'
-import IconWallet from '@/assets/projects/wallet.svg?raw'
-import IconAudits from '@/assets/projects/audits.svg?raw'
-import IconIdentity from '@/assets/projects/identity.svg?raw'
+import LogoBiatec from '@/assets/projects/biatec-v2-color.svg?url'
 
 /* eslint-disable no-useless-escape */
 </script>
@@ -18,7 +10,7 @@ import IconIdentity from '@/assets/projects/identity.svg?raw'
   <Layout :hideTopMenu="false">
     <div class="flex flex-column h-full">
       <div class="text-left">
-        <div class="main-logo" v-html="IconBiatec"></div>
+        <img class="main-logo" :src="LogoBiatec" alt="Biatec" />
       </div>
       <div class="flex-grow-1"></div>
       <Card class="m-0 text-center">
@@ -101,6 +93,11 @@ import IconIdentity from '@/assets/projects/identity.svg?raw'
                   Learn
                 </div>
               </a>
+              <RouterLink to="/branding">
+                <div class="button mx-1 md:mx-2 p-3 md:p-4 px-4 md:px-6 text-sm md:text-lg">
+                  Branding
+                </div>
+              </RouterLink>
               <a href="/contact-biatec" target="_blank" rel="noopener noreferrer">
                 <div class="button mx-1 md:mx-2 p-3 md:p-4 px-4 md:px-6 text-sm md:text-lg">
                   Contact us
@@ -142,15 +139,15 @@ import IconIdentity from '@/assets/projects/identity.svg?raw'
 }
 .main-logo {
   height: 6vh;
-  max-width: 20vw;
-  fill: white;
-  color: red;
-  text-align: left;
+  max-width: 100%;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
 }
 @media (min-width: 1px) {
   .main-logo {
     height: 20vh;
-    max-width: 100vw;
+    max-width: 100%;
   }
   .button {
     min-width: 90vw;
